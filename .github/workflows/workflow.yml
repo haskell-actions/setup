@@ -97,7 +97,7 @@ jobs:
               cabal: latest
               cabal_update: "true"
 
-          - os: macos-14
+          - os: macos-15
             plan:
               ghc:   latest
               cabal: latest
