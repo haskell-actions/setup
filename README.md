@@ -74,7 +74,8 @@ E.g., `8.10` will be resolved to `8.10.7`, and so will `8`.
 
 - `latest-nightly` (requires the resp. `ghcup-release-channel`, e.g. `https://ghc.gitlab.haskell.org/ghcup-metadata/ghcup-nightlies-0.0.7.yaml`)
 - `latest` (default)
-- `9.14.1` `9.14`
+- `9.14.2` `9.14`
+- `9.14.1`
 - `9.12.4` `9.12`
 - `9.12.2`
 - `9.12.1`
@@ -138,7 +139,8 @@ Suggestion: Try to support at least the three latest major versions of GHC.
 
 - `head` (the [cabal-head](https://github.com/haskell/cabal/releases/tag/cabal-head) release of the most recent build of the `master` branch)
 - `latest` (default, recommended)
-- `3.18.1.0` `3.18`
+- `3.18.2.0` `3.18`
+- `3.18.1.0`
 - `3.16.1.0` `3.16`
 - `3.16.0.0`
 - `3.14.2.0` `3.14`
